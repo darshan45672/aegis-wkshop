@@ -22,8 +22,8 @@ podman machine start    # Windows and macOS only
 ## 1 · Get the code and install
 
 ```bash
-git clone https://github.com/darshan45672/my-decks.git
-cd my-decks/apps/aegis
+git clone https://github.com/darshan45672/aegis-wkshop.git
+cd aegis-wkshop
 npm install
 ```
 
@@ -35,7 +35,7 @@ npm run setup           # starts the aegis-db container and seeds 40 machines, h
 
 ## 3 · Add your Gemini key
 
-Create a file called `.env.local` in `apps/aegis` (it is in `.gitignore`: **never commit a key**):
+Create a file called `.env.local` in the project folder (it is in `.gitignore`: **never commit a key**):
 
 ```bash
 # Windows PowerShell
